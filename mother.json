@@ -1,0 +1,16 @@
+{
+  "type": "micro",
+  "wake_word": "Mother",
+  "author": "Weyland-Yutani Corporation",
+  "website": "https://github.com/deftones064",
+  "model": "mother.tflite",
+  "version": 1,
+  "trained_languages": ["en"],
+  "micro": {
+    "probability_cutoff": 0.97,
+    "sliding_window_size": 5,
+    "feature_step_size": 10,
+    "tensor_arena_size": 30000,
+    "minimum_esphome_version": "2024.7.0"
+  }
+}
